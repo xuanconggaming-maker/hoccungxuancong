@@ -1,0 +1,130 @@
+:root {
+  --pink-men: #ff2d55; /* Hồng đậm nam tính */
+  --dark-bg: #111111;
+  --gray-card: #1e1e1e;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: var(--pink-men);
+}
+.navbar-brand {
+  color: white !important;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.btn-reg {
+  background: #000;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+}
+.btn-log {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  font-weight: bold;
+}
+
+/* Banner Slider */
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  background: #000;
+}
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease; /* Hiệu ứng mờ dần nhanh hơn cho hợp 2s */
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+}
+.slide.active {
+  opacity: 1;
+}
+
+/* Link ảnh banner - Bạn hãy thay link ảnh của bạn vào đây */
+.slide-1 {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://via.placeholder.com/1920x800/111/ff2d55?text=Banner+Chuyen+Gia");
+}
+.slide-2 {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://via.placeholder.com/1920x800/222/ff2d55?text=Uu+Dai+Khung");
+}
+
+.banner-overlay {
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+  border-left: 8px solid var(--pink-men);
+}
+
+/* Buttons & Text */
+.text-pink {
+  color: var(--pink-men) !important;
+}
+.btn-main {
+  background: var(--pink-men);
+  color: white;
+  border: none;
+  font-weight: bold;
+  padding: 12px 30px;
+  border-radius: 5px;
+}
+.title-border {
+  border-left: 6px solid var(--pink-men);
+  padding-left: 20px;
+}
+
+/* Features Section */
+.bg-dark-section {
+  background-color: var(--dark-bg);
+  border-top: 3px solid var(--pink-men);
+}
+.icon-pink {
+  font-size: 3.5rem;
+  color: var(--pink-men);
+}
+
+/* Footer */
+.footer-copy {
+  background: #000;
+  color: #666;
+  padding: 25px 0;
+  border-top: 1px solid #222;
+}
+.footer-copy p {
+  font-size: 0.9rem;
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .banner-container {
+    height: 400px;
+  }
+  .nav-btns {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 15px;
+  }
+}
